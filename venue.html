@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venues - BSCS Industry Visit 2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #1e293b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+        .venue-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .venue-card:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
+    <!-- Header -->
+    <header class="bg-slate-900 backdrop-blur-md shadow-sm border-b border-white/20 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <div class="flex items-center space-x-3">
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-white-900 to-white-700 bg-clip-text text-transparent">
+                        BSCS Industry Visit 2025
+                    </h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-white hover:text-blue-400 font-medium transition-colors">Home</a>
+                    <a href="index.html#speakers" class="text-white hover:text-blue-400 font-medium transition-colors">Speakers</a>
+                    <a href="venue.html" class="text-blue-400 font-medium transition-colors">Venue</a>
+                    <a href="schedule.html" class="text-white hover:text-blue-400 font-medium transition-colors">Schedule</a>
+                </nav>    
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-24 px-4 sm:px-8 lg:px-12 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-800/10 to-blue-900/10">
+            <!-- Back to Home -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+        <a href="index.html"
+            class="inline-flex items-center text-gray-600 hover:text-blue-400 transition-colors font-medium">
+            <i class="fas fa-arrow-left mr-2"></i>
+            Back to Home
+        </a>
+    </div>
+        
+        <div class="relative max-w-6xl mx-auto text-center mt-8">
+            <div class="mb-8">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6 gradient-text">Industry Visit Venues</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- Day 1 Venues -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Day 1</h2>
+                <p class="text-xl text-gray-600">June 9, 2025</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Foundever -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/foundever.jpg" alt="Foundever Philippines" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-building text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Foundever Philippines</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> Technopoint Building, Pasig City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 2/F Technopoint Building, 1 P. Guevarra St., San Juan, Metro Manila</p>
+                        <p class="text-gray-700">A modern office space in the heart of Pasig City, featuring state-of-the-art facilities and collaborative workspaces that reflect Foundever's commitment to innovation and customer experience excellence.</p>
+                    </div>
+                </div>
+
+                <!-- Google -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/google.jpg" alt="Google Philippines" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-green-600 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-search text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Google Philippines</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> Bonifacio Global City (BGC), Taguig City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 40th Floor, One Bonifacio High Street, 5th Avenue, Bonifacio Global City, Taguig</p>
+                        <p class="text-gray-700">Located in the prestigious BGC area, Google's office features innovative design, collaborative spaces, and cutting-edge technology that embodies the company's culture of creativity and innovation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Day 2 Venues -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Day 2</h2>
+                <p class="text-xl text-gray-600">June 10, 2025</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Teleperformance -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/Teleperformance1st.jpg" alt="Teleperformance Philippines" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-blue-500 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-headset text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Teleperformance Philippines</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> SM Aura Office, Bonifacio Global City (BGC), Taguig City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 26th Floor, SM Aura Tower, 26th Street, Bonifacio Global City, Taguig</p>
+                        <p class="text-gray-700">A premium office space in SM Aura Tower, featuring modern facilities and an Innovation Hub that showcases Teleperformance's commitment to digital transformation and human-centric solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Kollab -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/kollab.jpg" alt="Kollab Philippines" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-yellow-500 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-robot text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Kollab</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> Greenfield Tower, Mandaluyong City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 21st Floor, Greenfield Tower, Mayflower Street, Greenfield District, Mandaluyong City</p>
+                        <p class="text-gray-700">A dynamic workspace in Greenfield Tower that reflects Kollab's innovative approach to technology solutions, featuring collaborative areas and modern development facilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Day 3 Venues -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Day 3 </h2>
+                <p class="text-xl text-gray-600">June 11, 2025</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- ADB -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/adb.jpg" alt="Asian Development Bank" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-landmark text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">Asian Development Bank</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> ADB Avenue, Mandaluyong City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 6 ADB Avenue, Mandaluyong City 1550, Metro Manila, Philippines</p>
+                        <p class="text-gray-700">The prestigious ADB headquarters featuring world-class facilities, conference halls, and collaborative spaces that support the bank's mission of regional cooperation and development.</p>
+                    </div>
+                </div>
+
+                <!-- MicroSourcing -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden venue-card">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="assets/images/microsourcing.jpg" alt="MicroSourcing Philippines" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center mr-3">
+                                <i class="fas fa-briefcase text-white"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-gray-900">MicroSourcing</h3>
+                        </div>
+                        <p class="text-gray-600 mb-2"><strong>Location:</strong> Global One Center, Eastwood, Quezon City</p>
+                        <p class="text-gray-600 mb-4"><strong>Address:</strong> 3rd Floor, Global One Center, Eastwood Avenue, Bagumbayan, Quezon City</p>
+                        <p class="text-gray-700">A modern office space in the vibrant Eastwood area, featuring collaborative workspaces and training facilities that support MicroSourcing's mission of empowering businesses through digital solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 backdrop-blur-md shadow-sm border-t border-white/20 text-white py-6 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                <div class="flex items-center space-x-3">
+                    <span class="text-xl font-bold">BSCS Industry Visit 2025</span>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-github text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-linkedin text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-twitter text-2xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

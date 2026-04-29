@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 3 Journey - ADB & MicroSourcing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+     <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #1e293b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+        }
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+        }
+    </style>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
+     <!-- Header -->
+    <header class="bg-slate-900 backdrop-blur-md shadow-sm border-b border-white/20 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-6">
+                <div class="flex items-center space-x-3">
+                    <h1
+                        class="text-2xl font-bold bg-gradient-to-r from-white-900 to-white-700 bg-clip-text text-transparent">
+                        BSCS Industry Visit 2025
+                    </h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-blue-400 font-medium transition-colors">Home</a>
+                    <a href="index.html#speakers" class="text-white hover:text-blue-400 font-medium transition-colors">Speakers</a>
+                    <a href="venue.html" class="text-white hover:text-blue-400 font-medium transition-colors">Venue</a>
+                    <a href="schedule.html" class="text-white hover:text-blue-400 font-medium transition-colors">Schedule</a> 
+                </nav>               
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-600/10 to-blue-600/10">
+            <!-- Back to Home -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+        <a href="index.html"
+            class="inline-flex items-center text-gray-600 hover:text-blue-400 transition-colors font-medium">
+            <i class="fas fa-arrow-left mr-2"></i>
+            Back to Home
+        </a>
+    </div>
+        </div>
+        <div class="relative max-w-6xl mx-auto text-center">
+            <div class="mb-8">
+                <h2 class="text-5xl md:text-7xl font-bold mb-6 text-blue-700">DAY 3</h2>
+            </div>
+            
+            <!-- Journey Timeline -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-violet-600 rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-landmark text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-1xl font-bold text-gray-900">Asian Development Bank</h3>
+                            <p class="text-gray-600">Morning Session</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Regional development bank supporting infrastructure and inclusive growth
+                    </p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-clock mr-2"></i>
+                        9:00 AM - 12:00 PM
+                    </div>
+                </div>
+
+                <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-8 shadow-xl card-hover">
+                    <div class="flex items-center mb-6">
+                        <div class="w-12 h-12 bg-gradient-to-r from-orange-500 to-orange-600 rounded-xl flex items-center justify-center mr-4">
+                            <i class="fas fa-briefcase text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-bold text-gray-900">MicroSourcing</h3>
+                            <p class="text-gray-600">Afternoon Session</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Digital services company focused on talent development
+                    </p>
+                    <div class="flex items-center text-sm text-gray-500">
+                        <i class="fas fa-clock mr-2"></i>
+                        1:00 PM - 4:00 PM
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADB Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-purple-50/50 to-transparent">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">Asian Development Bank</h2>
+                <div class="w-32 h-1 bg-purple-500 mx-auto mb-8"></div>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    A morning visit to explore regional development and international careers
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="bg-white rounded-2xl shadow-xl p-8 card-hover">
+                        <h3 class="text-2xl font-bold text-purple-700 mb-6">What We Discovered</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            During our visit to ADB, we learned about their mission to support infrastructure development and regional cooperation. We also met with CXC, a global staffing company, who explained workforce management and labor law compliance in international settings.
+                        </p>
+                    </div>   
+
+                    <div class="bg-white rounded-2xl shadow-xl p-8 card-hover">
+                        <h3 class="text-2xl font-bold text-purple-700 mb-6">Career Insights</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            The fireside chat with ADB's IT leaders was incredibly inspiring. They shared their career journeys, discussed industry trends, and provided valuable advice on working in international organizations. The open Q&A session gave us practical insights into global career opportunities.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="bg-white rounded-2xl shadow-2xl overflow-hidden">
+                        <img src="assets/images/adb.jpg" alt="Asian Development Bank" class="w-full h-96 object-cover">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 mt-6">
+                        <img src="assets/images/adbgalerry2.jpg" alt="ADB Function Hall" class="w-full h-32 object-cover rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+                        <img src="assets/images/adbgalery4.jpg" alt="ADB IT Leaders" class="w-full h-32 object-cover rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MicroSourcing Section -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-violet-50/50 to-transparent">
+        <div class="max-w-6xl mx-auto">
+           <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">MicroSourcing</h2>
+            <div class="w-32 h-1 bg-orange-500 mx-auto mb-8"></div>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                An afternoon session focused on digital skills and personal branding
+            </p>
+        </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative order-2 lg:order-1">
+                    <div class="bg-white rounded-2xl shadow-2xl overflow-hidden">
+                        <img src="assets/images/microsourcing.jpg" alt="MicroSourcing Philippines" class="w-full h-96 object-cover">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4 mt-6">
+                        <img src="assets/images/maamhaeidmicro.jpg" alt="MicroSourcing Office" class="w-full h-32 object-cover rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+                        <img src="assets/images/linkedin workshop.jpg" alt="MicroSourcing Team" class="w-full h-32 object-cover rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
+                    </div>
+                </div>
+
+                <div class="space-y-8 order-1 lg:order-2">
+                   <div class="bg-white rounded-2xl shadow-xl p-8 card-hover">
+                    <h3 class="text-2xl font-bold text-orange-700 mb-6">Digital Skills</h3>
+                    <p class="text-gray-700 leading-relaxed mb-6">
+                        Ms. Heidee Enriquez, CEO of MicroSourcing, welcomed us and emphasized the importance of digital skills, adaptability, and lifelong learning. She encouraged us to stay curious and connect our academic studies with real-world job opportunities.
+                    </p>
+                </div>
+
+                    <div class="bg-white rounded-2xl shadow-xl p-8 card-hover">
+                        <h3 class="text-2xl font-bold text-orange-700 mb-6">Personal Branding</h3>
+                        <blockquote class="text-gray-700 italic leading-relaxed mb-4">
+                            "Building a strong online presence and personal brand is essential in today's digital and remote-work landscape. Your LinkedIn profile is your digital business card."
+                        </blockquote>
+                        <p class="text-gray-600">— LinkedIn Workshop Insights</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery CTA -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-6">View More Memories</h2>
+            <p class="text-xl text-blue-700 mb-8">
+                Explore our complete photo gallery from Day 3 journey
+            </p>
+            <a href="galleryday3.html" class="inline-flex items-center px-8 py-4 bg-white text-blue-900 font-semibold rounded-xl hover:bg-purple-50 transition-all duration-300 shadow-xl hover:shadow-2xl transform hover:-translate-y-2">
+                <i class="fas fa-images mr-3"></i>
+                View Day 3 Gallery
+                <i class="fas fa-arrow-right ml-3"></i>
+            </a>
+        </div>
+    </section>
+
+     <!-- Footer -->
+        <footer class="bg-slate-900 backdrop-blur-md shadow-sm border-t border-white/20 text-white py-6 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+                    <div class="flex items-center space-x-3">
+                        <span class="text-xl font-bold">BSCS Industry Visit 2025</span>
+                    </div>
+
+                    <div class="flex items-center space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+</body>
+
+</html>
